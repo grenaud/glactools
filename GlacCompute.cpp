@@ -68,6 +68,7 @@ void *mainComputationThread(void * argc){
     rc = pthread_mutex_unlock(&mutexTHREADID);
     checkResults("pthread_mutex_unlock()\n", rc);
 
+    bool warnedEmpty=false;
  checkqueue:    
     // stackIndex=-1;
     //check stack
@@ -112,8 +113,11 @@ void *mainComputationThread(void * argc){
 
 	    rc = pthread_mutex_unlock(&mutexQueue);
 	    checkResults("pthread_mutex_unlock()\n", rc);
-	    cerr<<"Queue is empty, thread #"<<rankThread<<" will sleep for 5 seconds, if this happens a lot, consider reducing the number of threads"<<endl;
- 	    sleep(2);
+	    if(!warnedEmpty){
+		cerr<<"Queue is empty, thread #"<<rankThread<<" will wait for data, if this happens a lot, consider reducing the number of threads"<<endl;
+		warnedEmpty=true;
+	    }
+ 	    usleep(100000);
 
  	    goto checkqueue;	   
  	}
@@ -350,6 +354,7 @@ void parallelP<STAT>::launchThreads(const string & filename,int numberOfThreads,
 	
 		
 	bool needToAskMutex=false;
+	bool warnedFull=false;
 	//add old
 	while( int(queueFilesToprocess->size()) > numberOfThreads ){
 	    needToAskMutex=true;
@@ -357,8 +362,11 @@ void parallelP<STAT>::launchThreads(const string & filename,int numberOfThreads,
 	    rc = pthread_mutex_unlock(&mutexQueue);
 	    checkResults("pthread_mutex_unlock()\n", rc);
 	    
-	    cerr<<"queue is full, sleeping for 4 seconds"<<endl;
-	    sleep(4);
+	    if(!warnedFull){
+	        cerr<<"queue is full, waiting for the threads"<<endl;
+	        warnedFull=true;
+	    }
+	    usleep(100000);
 	}
 
 	if(needToAskMutex){
@@ -399,6 +407,7 @@ void parallelP<STAT>::launchThreads(const string & filename,int numberOfThreads,
 	
 		
     bool needToAskMutex=false;
+    bool warnedFull=false;
     //add old
     while( int(queueFilesToprocess->size()) > numberOfThreads ){
 	needToAskMutex=true;
@@ -406,8 +415,11 @@ void parallelP<STAT>::launchThreads(const string & filename,int numberOfThreads,
 	rc = pthread_mutex_unlock(&mutexQueue);
 	checkResults("pthread_mutex_unlock()\n", rc);
 	    
-	cerr<<"queue is full, sleeping for 4 seconds"<<endl;
-	sleep(4);
+	if(!warnedFull){
+	    cerr<<"queue is full, waiting for the threads"<<endl;
+	    warnedFull=true;
+	}
+	usleep(100000);
     }
 
     if(needToAskMutex){
