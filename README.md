@@ -73,7 +73,7 @@ glactools aims at allowing users to convert genetic data into an intermediate fo
 
 Installing from the Ubuntu PPA:
 ----------------------
-On Ubuntu 24.04 LTS (noble), install glactools from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/glactools):
+On Ubuntu 24.04 LTS (noble) and 26.04 (resolute), install glactools from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/glactools):
 
     sudo add-apt-repository ppa:grenaud/glactools
     sudo apt update
