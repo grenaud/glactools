@@ -3,6 +3,7 @@
 ==========================================================
 
 [![GitHub release](https://img.shields.io/github/v/release/grenaud/glactools)](https://github.com/grenaud/glactools/releases/latest)
+[![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Fglactools-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/glactools)
 [![License](https://img.shields.io/github/license/grenaud/glactools)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.1093%2Fbioinformatics%2Fbtx749-blue.svg)](https://doi.org/10.1093/bioinformatics/btx749)
 
@@ -69,6 +70,16 @@ glactools aims at allowing users to convert genetic data into an intermediate fo
 * Combine a BAM file from a single individual and 1000Genomes data to G-PhoCS or ADMIXTURE input
 
 
+
+Installing from the Ubuntu PPA:
+----------------------
+On Ubuntu 24.04 LTS (noble), install glactools from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/glactools):
+
+    sudo add-apt-repository ppa:grenaud/glactools
+    sudo apt update
+    sudo apt install glactools
+
+The package installs the `glactools` command.
 
 Downloading:
 ----------------------
