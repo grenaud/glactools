@@ -3,6 +3,8 @@
 ==========================================================
 
 [![GitHub release](https://img.shields.io/github/v/release/grenaud/glactools)](https://github.com/grenaud/glactools/releases/latest)
+[![install with bioconda](https://img.shields.io/conda/vn/bioconda/glactools.svg?label=bioconda&color=brightgreen)](https://bioconda.github.io/recipes/glactools/README.html)
+[![Bioconda downloads](https://img.shields.io/conda/dn/bioconda/glactools.svg?label=bioconda%20downloads)](https://anaconda.org/bioconda/glactools)
 [![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Fglactools-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/glactools)
 [![License](https://img.shields.io/github/license/grenaud/glactools)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.1093%2Fbioinformatics%2Fbtx749-blue.svg)](https://doi.org/10.1093/bioinformatics/btx749)
@@ -70,6 +72,12 @@ glactools aims at allowing users to convert genetic data into an intermediate fo
 * Combine a BAM file from a single individual and 1000Genomes data to G-PhoCS or ADMIXTURE input
 
 
+
+Installing with Bioconda:
+----------------------
+On Linux x86-64 with [Bioconda](https://bioconda.github.io/) set up:
+
+    conda install -c bioconda glactools
 
 Installing from the Ubuntu PPA:
 ----------------------
