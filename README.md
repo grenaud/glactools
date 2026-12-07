@@ -311,7 +311,6 @@ The root is an individual or population that is an outgroup to all other individ
 
 ### how do I specify the root and ancestral population
 
-<<<<<<< HEAD
 if you're dealing with hominin samples,  we recommend using the -epo option which uses  EPO alignments from Ensembl which are alignments to different primate species. otherwise simply transform  a VCF file  from the roof population  using the program "usepopsrootanc". The EPO information can be found here for hg19:
 
     ftp://ftp.healthtech.dtu.dk/public/EPO/all_hg19.epo.gz
@@ -321,8 +320,8 @@ and here for hg38:
 
     ftp://ftp.healthtech.dtu.dk/public/EPO/all_hg38.epo.gz
     ftp://ftp.healthtech.dtu.dk/public/EPO/all_hg38.epo.gz.tbi
-=======
-if you're dealing with hominin samples,  we recommend using the -epo option which uses  EPO alignments from Ensembl which are alignments to different primate species. otherwise simply transform  a VCF file  from the roof population  using the program "usepopsrootanc". Here is an example:
+
+Here is an example of the second option, using "usepopsrootanc":
 
 Suppose you have a file with the populations you want to use as outgroup and ancestor. In the case of hominin, it would be the chimp as outgroup and the Chimp/human ancestor as the ancestor. For example we have the following:
 
@@ -475,7 +474,6 @@ In this case I have created 1 superfluous files, depending on the level of comfo
 `glactools replaceanc  file2.acf.gz  <(glactools usepopsrootanc -u file1.acf.gz chimp ChimpHumanAncestor )  > file4.acf.gz
 `
 
->>>>>>> 6d59fd67972381a17ace6dafa267e8e49a57f81c
 
 
 ### Can glactools handle data coming from simulations?
