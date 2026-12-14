@@ -27,7 +27,7 @@ string GlacNoStrictSharing::usage() const{
 	"effectively throw out every variable site in <group 1> <group 2>\n"+
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n";
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n";
 
     return usage;
 }

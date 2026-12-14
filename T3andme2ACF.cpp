@@ -51,7 +51,7 @@ string T3andme2ACF::usage() const{
 	"\nThis program convert 23andme files into ACF (prints to the stdout)\n"+
 	
 			      "\t"+"--fai [file]" + "\t\t"+"Fasta index for genome (produced by \"samtools faidx\") (default: none)\n"+
-			      "\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+			      "\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 
 			      "\t"+"--epo [EPO file]"       +"\t" +"Use file as EPO alignment to set the (default: none)\n"+   
 			      "\t"+"                "       +"\t" +"ancestral/root alleles for hominin samples\n"+   

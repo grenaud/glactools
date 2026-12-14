@@ -20,7 +20,7 @@ string GlacUndef::usage() const{
 "\tGLF: the genotype likelihood does not seem defined\n"+
 "\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\t"+"--allowrootun\t\t\tAllow the root and ancestral to be undefined\n\n";
     return usage;
 }

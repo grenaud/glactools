@@ -18,7 +18,7 @@ string GlacRename::usage() const{
 	"\nThis program will rename populations  \"oldpopname1,oldpopname2,...\" with  \"newpopname1,newpopname2,...\" \n"+
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\n";
 	//  "\t\t-ts\tKeep transitions only\n"+
 	// "\t\t-tv\tKeep transversions only\n";

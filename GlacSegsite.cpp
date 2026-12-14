@@ -18,7 +18,7 @@ string GlacSegsite::usage() const{
 	"\nThis program will retain sites where the allele count is greater than 0 for either the reference or alternative for at least one individual\n"+
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	 "\t\t-ts\tKeep transitions only\n"+
 	"\t\t-tv\tKeep transversions only\n";
     return usage;

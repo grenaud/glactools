@@ -25,7 +25,7 @@ string GlacPopsub::usage() const{
 	"ex:  glactools popsub data.acf.gz \"Papuan,Austalian\""+"\n"+
 	"will keep the \"Papuan\" and \"Austalian\" individuals and remove the others\n"+
 	"Options:"+"\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\n"
 	;
 }

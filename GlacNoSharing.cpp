@@ -27,7 +27,7 @@ string GlacNoSharing::usage() const{
 	"Use \"snosharing\" for a strict no sharing but  throwing out segragating sites\n"+
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n";
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n";
     return usage;
 }
 

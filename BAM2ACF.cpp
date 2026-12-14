@@ -116,7 +116,7 @@ string BAM2ACF::usage() const{
 	                "\t<fasta file> is the fasta file of the reference genome used for mapping\n"+
 	                "\t<name sample> is the name you wish the sample to have\n"+
 			"\tOptions\n"+	     
-   	                 "\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+   	                 "\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
                          "\t"+"--epo [EPO file]"       +"\t" +"Use file as EPO alignment to set the (default: none)\n"+   
                          "\t"+"--bed [BED file]"       +"\t" +"Restrict positions to those in a BED file (default: none)\n"+   
                          "\t"+"--pp            "       +"\t" +"Restrict pairs to proper pairs (default: "+booleanAsString(onlyPP)+")\n"+   

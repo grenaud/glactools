@@ -25,7 +25,7 @@ string GlacUnion::usage() const{
 		  "and prints to STDOUT. It will skip triallelic sites\n"+
 	          "Files have to be from the same organism\n"+
                   "Options:\n"+
-		  "\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"
+		  "\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"
              	;
 
 

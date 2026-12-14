@@ -83,7 +83,7 @@ public:
 		os<<"Filter sites close labeled as systematic error (SysErr) = "<<booleanAsString(ct.systemError)<<endl;
 		
 		os<<"Minimum coverage                                        = "<<ct.minCovcutoff<<endl;
-		os<<"Minimum coverage                                        = "<<ct.maxCovcutoff<<endl;
+		os<<"Maximum coverage                                        = "<<ct.maxCovcutoff<<endl;
 		os<<"--------------"<<endl;
 	    }
 	}

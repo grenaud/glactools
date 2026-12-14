@@ -20,7 +20,7 @@ string GlacMindef::usage() const{
 
 "\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\t"+"-min" + "\t[count]\t\t"+"Filter sites where 1 individual has less than [count] defined bases (default: "+booleanAsString(minBaseC)+")\n"+
 
 	"\t"+"--allowrootun\t\t\tAllow the root and ancestral to be less than [count] alleles\n\n";

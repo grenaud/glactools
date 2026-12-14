@@ -25,7 +25,7 @@ string GlacUsePopAsRootAnc::usage() const{
 	"ex:  glactools usepopsrootanc data.acf.gz  Pop1 Pop2"+"\n"+
 	"will use the Pop1 and Pop2 as the root and anc\n"+
 	"Options:"+"\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\n"
 	;
 }

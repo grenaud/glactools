@@ -29,7 +29,7 @@ string GlacMeld::usage() const{
 	"ex:  glactools meld data.acf.gz \"Papuan,Austalian\" \"Oceanians\"  \"Yoruba,Mende\" \"WestAfricans\"   "+"\n"+
 	"\n"+
 	"Options:"+"\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\t"+"-f" + " [file]\t\t"+"Merge populations according to file in the following tab-delimited format:\n"+
 	"\t"+"\t\t\t"             +"popToMerge1_to_1,popToMerge2_to_1,.... newid1\n"+
         "\t"+"\t\t\t"             +"popToMerge1_to_2,popToMerge2_to_2,.... newid2\n"+

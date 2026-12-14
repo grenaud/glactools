@@ -25,7 +25,7 @@ string GlacSharing::usage() const{
 	"A random allele is picked (biased for allele count) for heterozygous (or variable in a population)  position so do not be surprised if you get different outputs every time\n"+
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n";
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n";
     return usage;
 }
 

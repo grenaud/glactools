@@ -25,7 +25,7 @@ string GlacReheader::usage() const{
 	"         and downstream programs might not work\n"+	
 	"ex:  glactools reheader data.acf.gz header.txt"+"\n"+
 	"Options:"+"\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\n"
 	;
 }

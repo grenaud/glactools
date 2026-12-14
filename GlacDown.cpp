@@ -30,7 +30,7 @@ string GlacDown::usage() const{
 	"will downsample the allele count for  the \"Papuan\" and \"Austalian\" individuals\n"+
 	"Options:"+"\n"+	
 	"\t"+"-c [count]" + "\t\t"+"Downsample exactly [count] allele (default: "+stringify(count)+")\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\n"
 	;
 }

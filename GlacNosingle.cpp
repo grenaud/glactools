@@ -19,7 +19,7 @@ string GlacNosingle::usage() const{
 	"which could be the reference or alternative base\n"
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 	"\t"+"-r" + "\t\t\t"+"Include root/anc as potential individuals (default: "+booleanAsString(includeRootAnc)+")\n";
 
     return usage;

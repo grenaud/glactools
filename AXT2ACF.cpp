@@ -25,7 +25,7 @@ string AXT2ACF::usage() const{
 	"  glactools axt2acf  1 PanTro5 chr1.hg19.panTro5.net.axt.gz > output.acf.gz\n"
 	"\n"+
 	"\t"+"--fai [file]" + "\t\t"+"Fasta index for genome (produced by \"samtools faidx\") (default: none)\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n"+
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n"+
 
 		  
 	"";

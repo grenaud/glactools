@@ -18,7 +18,7 @@ string GlacReplaceAncestor::usage() const{
 	"\nThis program will print the first GLAC file but with the ancestral information from the second one to STDOUT.\n"+
 	"\n"+
 	"Options:\n"+
-	"\t"+"-u" + "\t\t\t"+"Produce uncopressed output (default: "+booleanAsString(uncompressed)+")\n";
+	"\t"+"-u" + "\t\t\t"+"Produce uncompressed output (default: "+booleanAsString(uncompressed)+")\n";
     return usage;
 }
 
