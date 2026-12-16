@@ -36,7 +36,7 @@ BibTeX:
   volume    = {34},
   number    = {8},
   pages     = {1398--1400},
-  publisher = {Oxford University Press},
+  publisher = {{Oxford University Press}},
   doi       = {10.1093/bioinformatics/btx749},
   url       = {https://doi.org/10.1093/bioinformatics/btx749}
 }
